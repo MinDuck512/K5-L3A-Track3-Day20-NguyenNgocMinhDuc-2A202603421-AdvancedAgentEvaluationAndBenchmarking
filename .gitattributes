@@ -1,0 +1,4 @@
+# Preserve the exact LF bytes required by benchmark pins and slice checksums.
+agent_harness/** text eol=lf
+benchmarks/tau2_bench_lite/** text eol=lf
+slices/*.json text eol=lf
